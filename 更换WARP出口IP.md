@@ -9,9 +9,4 @@
 - Telegram_Token：脚本自带的简易Bot推送消息功能，此处为bot的Token（不填写不影响使用）
 - Telegram_ChatID：脚本自带的简易bot推送消息功能，此处为bot推送的消息ID（不填写不影响使用）
 
-Crontab自动执行个人建议根据难易程度进行调整，如果是使用的本项目的脚本，切换一次IP大概需要5~8s，建议调整10min检测一次
-
-```
-SHELL=/bin/bash
-*/10 * * * * bash /path/to/scirpt/switch.sh
-```
+脚本已经内置了循环逻辑，只需要放入screen中跑即可。具体教程可Google，这里不过多赘述
